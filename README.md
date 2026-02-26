@@ -46,6 +46,29 @@ Each agent performs a specialized task and passes structured output to the next 
 
 ## Setup Instructions
 
+
+## Recruiter Summary
+
+This project is a production-style multi-agent AI system built using CrewAI for financial document analysis.  
+It demonstrates agent orchestration, AI workflow design, and automated decision intelligence generation.
+
+The system uses specialized AI agents to perform:
+- Financial document parsing  
+- KPI and metric extraction  
+- Risk and uncertainty analysis  
+- Automated summarization  
+- Strategic business insight generation  
+
+This project showcases practical skills in:
+- Multi-agent AI architecture  
+- Prompt engineering  
+- AI workflow orchestration  
+- System design  
+- Debugging and optimization  
+- Scalable AI system engineering  
+
+It was developed as part of an AI Internship Debug Challenge involving debugging, optimization, and architectural improvements in an AI-based financial analysis system.
+
 ```bash
 pip install -r requirements.txt
 python main.py
