@@ -1,0 +1,27 @@
+# Core
+crewai==0.130.0
+crewai-tools==0.47.1
+
+# LLM
+openai==1.30.5
+
+# PDF & Data Processing
+pypdf==4.2.0
+pandas==2.2.2
+numpy==1.26.4
+
+# Utilities
+python-dotenv==1.0.1
+requests==2.31.0
+tqdm==4.66.4
+
+# Validation
+pydantic==1.10.13
+
+# CLI / UX
+click==8.1.7
+rich==13.7.1
+
+# Optional (for future API expansion)
+fastapi==0.110.3
+uvicorn==0.29.0
